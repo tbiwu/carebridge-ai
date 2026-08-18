@@ -1,0 +1,472 @@
+{
+  "users": [
+    {
+      "id": "user-elena",
+      "name": "Elena Vasquez",
+      "email": "elena.vasquez@carebridge.demo",
+      "password": "demo1234",
+      "role": "patient",
+      "patientId": "pt-elena"
+    },
+    {
+      "id": "user-james",
+      "name": "James Okonkwo",
+      "email": "james.okonkwo@carebridge.demo",
+      "password": "demo1234",
+      "role": "patient",
+      "patientId": "pt-james"
+    },
+    {
+      "id": "user-priya",
+      "name": "Priya Sharma",
+      "email": "priya.sharma@carebridge.demo",
+      "password": "demo1234",
+      "role": "patient",
+      "patientId": "pt-priya"
+    },
+    {
+      "id": "user-marcus",
+      "name": "Marcus Chen",
+      "email": "marcus.chen@carebridge.demo",
+      "password": "demo1234",
+      "role": "patient",
+      "patientId": "pt-marcus"
+    },
+    {
+      "id": "user-sofia",
+      "name": "Sofia Vasquez",
+      "email": "sofia.vasquez@carebridge.demo",
+      "password": "demo1234",
+      "role": "caregiver",
+      "patientId": "pt-elena"
+    },
+    {
+      "id": "user-nurse",
+      "name": "Aisha Patel, RN",
+      "email": "nurse.patel@carebridge.demo",
+      "password": "demo1234",
+      "role": "nurse",
+      "patientId": null
+    },
+    {
+      "id": "user-coord",
+      "name": "David Lee",
+      "email": "coordinator.lee@carebridge.demo",
+      "password": "demo1234",
+      "role": "coordinator",
+      "patientId": null
+    }
+  ],
+  "patients": [
+    {
+      "id": "pt-elena",
+      "name": "Elena Vasquez",
+      "preferredName": "Elena",
+      "mrn": "FIC-48291",
+      "dateOfBirth": "1984-03-12",
+      "age": 42,
+      "dischargeDate": "2026-08-12",
+      "hospital": "Riverside Community Hospital (fictional)",
+      "unit": "Surgical Step-Down",
+      "reasonForStay": "Laparoscopic appendectomy after acute appendicitis",
+      "attending": "Dr. Camila Ortiz",
+      "careCoordinator": "David Lee",
+      "emergencyContact": "Sofia Vasquez (daughter)",
+      "clinicName": "Riverside Surgery Clinic (fictional)",
+      "clinicPhone": "(555) 014-2891",
+      "nurseLine": "(555) 014-2810",
+      "afterHoursPhone": "(555) 014-9000",
+      "status": "Home – day 2 after discharge"
+    },
+    {
+      "id": "pt-james",
+      "name": "James Okonkwo",
+      "preferredName": "James",
+      "mrn": "FIC-11904",
+      "dateOfBirth": "1958-07-22",
+      "age": 68,
+      "dischargeDate": "2026-08-11",
+      "hospital": "Harborview Regional Medical Center (fictional)",
+      "unit": "Cardiology",
+      "reasonForStay": "Hospital stay for worsening heart-failure symptoms, now stable for home",
+      "attending": "Dr. Naomi Brooks",
+      "careCoordinator": "David Lee",
+      "emergencyContact": "Grace Okonkwo (spouse)",
+      "clinicName": "Harborview Heart-Failure Clinic (fictional)",
+      "clinicPhone": "(555) 014-3308",
+      "nurseLine": "(555) 014-3310",
+      "afterHoursPhone": "(555) 014-9000",
+      "status": "Home with daily weight checks"
+    },
+    {
+      "id": "pt-priya",
+      "name": "Priya Sharma",
+      "preferredName": "Priya",
+      "mrn": "FIC-77320",
+      "dateOfBirth": "1965-11-04",
+      "age": 61,
+      "dischargeDate": "2026-08-10",
+      "hospital": "Lakeside Orthopedic Institute (fictional)",
+      "unit": "Joint Replacement",
+      "reasonForStay": "Right total knee replacement",
+      "attending": "Dr. Henry Walsh",
+      "careCoordinator": "David Lee",
+      "emergencyContact": "Anil Sharma (spouse)",
+      "clinicName": "Lakeside Orthopedic Clinic (fictional)",
+      "clinicPhone": "(555) 014-7741",
+      "nurseLine": "(555) 014-7744",
+      "afterHoursPhone": "(555) 014-9000",
+      "status": "Home with physical therapy"
+    },
+    {
+      "id": "pt-marcus",
+      "name": "Marcus Chen",
+      "preferredName": "Marcus",
+      "mrn": "FIC-33018",
+      "dateOfBirth": "1971-01-30",
+      "age": 55,
+      "dischargeDate": "2026-08-13",
+      "hospital": "Northridge General Hospital (fictional)",
+      "unit": "Medicine",
+      "reasonForStay": "Community-acquired pneumonia, completed inpatient antibiotics",
+      "attending": "Dr. Leila Haddad",
+      "careCoordinator": "David Lee",
+      "emergencyContact": "Amy Chen (sister)",
+      "clinicName": "Northridge Medicine Clinic (fictional)",
+      "clinicPhone": "(555) 014-5512",
+      "nurseLine": "(555) 014-5518",
+      "afterHoursPhone": "(555) 014-9000",
+      "status": "Home – finishing oral antibiotics"
+    }
+  ],
+  "instructions": [
+    {
+      "id": "instr-elena",
+      "patientId": "pt-elena",
+      "title": "Approved discharge instructions – Elena Vasquez",
+      "approvedBy": "Dr. Camila Ortiz",
+      "approvedOn": "2026-08-12",
+      "summary": "Home recovery after laparoscopic appendectomy. Focus on incision care, walking, pain medicine as written, and warning signs that need a call or emergency visit.",
+      "sections": [
+        {
+          "id": "el-meds",
+          "category": "medications",
+          "heading": "Medications after surgery",
+          "content": "Take acetaminophen 650 mg by mouth every 6 hours as needed for pain, not more than 3,000 mg in 24 hours. If pain is not controlled with acetaminophen, you may take ibuprofen 400 mg with food every 8 hours as needed. Do not take additional products that already contain acetaminophen. You were not prescribed opioid pain medicine. Resume your usual home medicines: levothyroxine 75 mcg each morning on an empty stomach. Do not start, stop, or change any dose unless your care team tells you to.",
+          "instructionId": "EL-MED-001"
+        },
+        {
+          "id": "el-incision",
+          "category": "home-care",
+          "heading": "Incision and wound care",
+          "content": "You have three small laparoscopic incisions covered with adhesive strips. Keep the incisions clean and dry for 48 hours after discharge. After 48 hours you may shower and gently pat the area dry. Do not soak in a bathtub, hot tub, or swimming pool for 14 days. Do not apply creams, ointments, or hydrogen peroxide unless your surgeon’s office instructs you. The adhesive strips may fall off on their own; if they are still in place after 10 days, you may remove them.",
+          "instructionId": "EL-HOME-001"
+        },
+        {
+          "id": "el-activity",
+          "category": "activity",
+          "heading": "Activity and lifting limits",
+          "content": "Walk several times a day, starting with short indoor walks. Walking helps prevent blood clots and constipation. Do not lift more than 10 pounds for 2 weeks. Avoid sit-ups, abdominal straining, and high-impact exercise until your surgeon clears you at the follow-up visit. You may climb stairs slowly. Do not drive while you are taking medicine that makes you sleepy. Most people in this fictional pathway return to desk work in 1 to 2 weeks if they feel ready.",
+          "instructionId": "EL-ACT-001"
+        },
+        {
+          "id": "el-diet",
+          "category": "home-care",
+          "heading": "Eating, drinking, and bowels",
+          "content": "Start with light meals. Drink water regularly. Anesthesia and pain medicine can slow the bowels. If you have not had a bowel movement by day 3 after surgery, take docusate 100 mg twice daily as written on your medication list. Call the surgeon’s office if you have vomiting that keeps you from keeping fluids down, or if you have no bowel movement by day 5.",
+          "instructionId": "EL-HOME-002"
+        },
+        {
+          "id": "el-warnings",
+          "category": "warning-signs",
+          "heading": "Warning signs – call or seek emergency care",
+          "content": "Call the surgeon’s office during business hours for fever of 100.4°F (38°C) or higher, increasing redness or drainage from an incision, or pain that is getting worse instead of better. Seek emergency care or call emergency services for chest pain, trouble breathing, fainting, vomiting blood, or a sudden severe abdominal pain that is different from expected soreness. CareBridge cannot decide whether a symptom is an emergency.",
+          "instructionId": "EL-WARN-001"
+        },
+        {
+          "id": "el-followup",
+          "category": "follow-up",
+          "heading": "Follow-up plan",
+          "content": "See Dr. Camila Ortiz in the surgery clinic on August 26, 2026 at 10:15 a.m. for incision check and activity clearance. If you cannot keep this visit, call the clinic at the number on your after-visit summary. Bring your medication list.",
+          "instructionId": "EL-FUP-001"
+        },
+        {
+          "id": "el-recovery",
+          "category": "recovery",
+          "heading": "What recovery usually looks like",
+          "content": "Shoulder-tip or gas pain can last a few days after laparoscopy and often improves with walking. Incision soreness should gradually lessen over 1 to 2 weeks. Tiredness is common in the first week. These notes describe the approved pathway for this fictional discharge. They are not a diagnosis if something new appears.",
+          "instructionId": "EL-REC-001"
+        }
+      ],
+      "documentName": "Approved discharge instructions – Elena Vasquez",
+      "revision": "1.0"
+    },
+    {
+      "id": "instr-james",
+      "patientId": "pt-james",
+      "title": "Approved discharge instructions – James Okonkwo",
+      "approvedBy": "Dr. Naomi Brooks",
+      "approvedOn": "2026-08-11",
+      "summary": "Home plan after a heart-failure hospital stay. Daily weights, fluid and salt limits, medicine timing, and clear reasons to call the heart-failure clinic.",
+      "sections": [
+        {
+          "id": "ja-meds",
+          "category": "medications",
+          "heading": "Heart medicines – take exactly as written",
+          "content": "Take furosemide 40 mg by mouth each morning. Take lisinopril 10 mg by mouth each morning. Take metoprolol succinate 50 mg by mouth each morning with food. Take spironolactone 25 mg by mouth each morning. Take aspirin 81 mg by mouth once daily. Do not skip water pills when you travel. Do not take extra water pills on your own. Do not use ibuprofen or naproxen unless Dr. Brooks approves them, because those medicines can worsen fluid retention. If you miss a dose, take it when you remember unless it is close to the next dose; do not double up.",
+          "instructionId": "JA-MED-001"
+        },
+        {
+          "id": "ja-weight",
+          "category": "home-care",
+          "heading": "Daily weight and fluid plan",
+          "content": "Weigh yourself every morning after using the bathroom, before breakfast, in similar clothes. Write the number in your log. Call the heart-failure clinic the same day if you gain 3 pounds in 1 day or 5 pounds in 1 week. Limit fluids to 2 liters (about 64 ounces) in 24 hours unless the clinic changes this limit. Count soup, ice cream, and coffee toward the fluid total.",
+          "instructionId": "JA-HOME-001"
+        },
+        {
+          "id": "ja-diet",
+          "category": "home-care",
+          "heading": "Sodium (salt) guidance",
+          "content": "Aim for less than 2,000 mg of sodium per day. Choose fresh or frozen vegetables without sauce, and rinse canned foods. Avoid processed meats, restaurant soups, and salted snacks. Read labels. A dietitian visit is scheduled; bring questions about favorite foods.",
+          "instructionId": "JA-HOME-002"
+        },
+        {
+          "id": "ja-activity",
+          "category": "activity",
+          "heading": "Activity after discharge",
+          "content": "Walk on a flat surface for 5 to 10 minutes two to three times a day if you are not short of breath at rest. Stop and sit if you become dizzy, have chest pressure, or cannot speak a full sentence. Do not start a new gym program until the clinic visit. You may climb one flight of stairs slowly. Rest after meals if needed.",
+          "instructionId": "JA-ACT-001"
+        },
+        {
+          "id": "ja-warnings",
+          "category": "warning-signs",
+          "heading": "Warning signs – call the clinic or emergency services",
+          "content": "Call the heart-failure clinic the same day for swelling that is new in the legs or abdomen, sudden weight gain as defined above, needing more pillows to sleep, or a new dry cough. Seek emergency care for chest pain, severe shortness of breath, fainting, or coughing up pink frothy sputum. CareBridge cannot diagnose a heart attack or decide emergency severity.",
+          "instructionId": "JA-WARN-001"
+        },
+        {
+          "id": "ja-followup",
+          "category": "follow-up",
+          "heading": "Follow-up plan",
+          "content": "Heart-failure clinic with Dr. Naomi Brooks on August 18, 2026 at 9:00 a.m. Lab work (basic metabolic panel) is ordered for the morning of that visit. Home health nursing will visit on August 15, 2026 to review medicines and the weight log. Bring your medicine bottles and weight log to every visit.",
+          "instructionId": "JA-FUP-001"
+        },
+        {
+          "id": "ja-recovery",
+          "category": "recovery",
+          "heading": "Recovery expectations",
+          "content": "Energy often improves over 1 to 2 weeks after extra fluid is removed. Some people still feel tired in the afternoon; plan rest. This packet explains the approved home plan. It does not change your diagnosis or replace a call to the clinic if you feel worse.",
+          "instructionId": "JA-REC-001"
+        }
+      ],
+      "documentName": "Approved discharge instructions – James Okonkwo",
+      "revision": "1.0"
+    },
+    {
+      "id": "instr-priya",
+      "patientId": "pt-priya",
+      "title": "Approved discharge instructions – Priya Sharma",
+      "approvedBy": "Dr. Henry Walsh",
+      "approvedOn": "2026-08-10",
+      "summary": "Home recovery after right total knee replacement, including blood-clot prevention, physical therapy, incision care, and equipment use.",
+      "sections": [
+        {
+          "id": "pr-meds",
+          "category": "medications",
+          "heading": "Pain, clot prevention, and home medicines",
+          "content": "Take aspirin 81 mg twice daily with food for 28 days for blood-clot prevention, as written by Dr. Walsh. For pain, take acetaminophen 1,000 mg every 8 hours around the clock for the first 3 days, then as needed, not more than 3,000 mg in 24 hours. You may take oxycodone 5 mg every 6 hours as needed for severe pain only; this was dispensed as 12 tablets. Do not drink alcohol while taking oxycodone. Resume atorvastatin 20 mg at bedtime and metformin 500 mg twice daily with meals. Do not change diabetes medicine on your own. A stool softener (docusate 100 mg twice daily) is recommended while you take opioid pain medicine.",
+          "instructionId": "PR-MED-001"
+        },
+        {
+          "id": "pr-pt",
+          "category": "activity",
+          "heading": "Walking, therapy, and precautions",
+          "content": "Use the front-wheeled walker until your physical therapist says you may use a cane. Put only the amount of weight on the right leg that therapy has approved; for this fictional plan that is weight-bearing as tolerated. Do the home exercise sheet three times a day: ankle pumps, quad sets, and heel slides. Do not kneel on the new knee, do not twist the leg, and do not place a pillow directly under the knee for long periods because that can limit straightening. Outpatient physical therapy starts August 14, 2026.",
+          "instructionId": "PR-ACT-001"
+        },
+        {
+          "id": "pr-incision",
+          "category": "home-care",
+          "heading": "Incision and dressing",
+          "content": "Leave the waterproof dressing in place until the August 17 clinic visit unless it becomes soaked or peels off. You may shower with the dressing on. Do not soak the knee. Watch for spreading redness, foul drainage, or opening of the incision and call the orthopedic nurse line if those occur.",
+          "instructionId": "PR-HOME-001"
+        },
+        {
+          "id": "pr-home",
+          "category": "home-care",
+          "heading": "Home safety and ice",
+          "content": "Ice the knee 20 minutes each hour while awake for the first 3 days, then 4 to 6 times a day. Keep the ice pack in a cloth so it does not sit on bare skin. Remove throw rugs. Use the raised toilet seat and shower chair delivered by durable medical equipment. Sleep with the leg elevated on pillows under the calf, not under the knee.",
+          "instructionId": "PR-HOME-002"
+        },
+        {
+          "id": "pr-warnings",
+          "category": "warning-signs",
+          "heading": "Warning signs after joint replacement",
+          "content": "Call the orthopedic nurse line for fever of 101°F (38.3°C) or higher, calf pain or swelling that is much worse on one side, or drainage that soaks the dressing. Seek emergency care for chest pain, sudden shortness of breath, or coughing up blood — these can be signs of a blood clot in the lung. CareBridge cannot diagnose a clot.",
+          "instructionId": "PR-WARN-001"
+        },
+        {
+          "id": "pr-followup",
+          "category": "follow-up",
+          "heading": "Follow-up plan",
+          "content": "Staple check with the orthopedic physician assistant on August 17, 2026 at 1:30 p.m. Physical therapy at Lakeside Rehab on August 14, 2026 at 11:00 a.m. Primary care follow-up for diabetes medicines on August 24, 2026 at 8:45 a.m.",
+          "instructionId": "PR-FUP-001"
+        },
+        {
+          "id": "pr-recovery",
+          "category": "recovery",
+          "heading": "Recovery expectations",
+          "content": "Swelling and bruising from the thigh to the ankle are common for several weeks. Night pain can last 4 to 6 weeks. Full recovery in this fictional pathway is measured in months, not days. Keep doing the exercise sheet even on sore days, unless the therapist or surgeon tells you to pause.",
+          "instructionId": "PR-REC-001"
+        }
+      ],
+      "documentName": "Approved discharge instructions – Priya Sharma",
+      "revision": "1.0"
+    },
+    {
+      "id": "instr-marcus",
+      "patientId": "pt-marcus",
+      "title": "Approved discharge instructions – Marcus Chen",
+      "approvedBy": "Dr. Leila Haddad",
+      "approvedOn": "2026-08-13",
+      "summary": "Home completion of pneumonia treatment, including the remaining antibiotic course, breathing support, rest, and reasons to return.",
+      "sections": [
+        {
+          "id": "ma-meds",
+          "category": "medications",
+          "heading": "Antibiotics and symptom medicines",
+          "content": "Finish amoxicillin-clavulanate 875 mg / 125 mg by mouth twice daily with food through August 20, 2026, even if you feel better sooner. Do not save leftover antibiotic tablets. You may take guaifenesin 400 mg every 12 hours as needed to loosen mucus. You may take acetaminophen 650 mg every 6 hours as needed for fever or chest wall ache, not more than 3,000 mg in 24 hours. Resume amlodipine 5 mg each morning for blood pressure. Do not start leftover antibiotics from a previous illness.",
+          "instructionId": "MA-MED-001"
+        },
+        {
+          "id": "ma-breathing",
+          "category": "home-care",
+          "heading": "Breathing, cough, and rest",
+          "content": "Use the incentive spirometer 10 times every hour while awake, as practiced in the hospital. Sit up for meals. A lingering cough can last 2 to 4 weeks after pneumonia. Rest more than usual this week. Drink fluids unless your other doctors have given you a fluid limit — none is listed on this packet.",
+          "instructionId": "MA-HOME-001"
+        },
+        {
+          "id": "ma-activity",
+          "category": "activity",
+          "heading": "Activity and return to work",
+          "content": "Short walks around the home are encouraged. Stop if you become more short of breath than you were at discharge. Do not return to warehouse lifting work until Dr. Haddad clears you at the follow-up visit. You may do light computer work from home if you feel able. Do not drive if you are dizzy or unusually short of breath.",
+          "instructionId": "MA-ACT-001"
+        },
+        {
+          "id": "ma-isolation",
+          "category": "home-care",
+          "heading": "Reducing spread at home",
+          "content": "Cover coughs, wash hands, and consider a mask around people with weak immune systems until you have been fever-free for 24 hours without fever-reducing medicine and have completed at least 48 hours of the home antibiotic. This is general discharge guidance from the approved packet, not a public-health diagnosis for household members.",
+          "instructionId": "MA-HOME-002"
+        },
+        {
+          "id": "ma-warnings",
+          "category": "warning-signs",
+          "heading": "Warning signs – call or seek emergency care",
+          "content": "Call Dr. Haddad’s office if fever returns after it had stopped, if you cannot keep the antibiotic down, or if your breathing is worse than on the day you left the hospital. Seek emergency care for chest pain, lips or fingertips turning blue, confusion, or breathing so hard you cannot speak. CareBridge cannot diagnose worsening pneumonia or a blood clot.",
+          "instructionId": "MA-WARN-001"
+        },
+        {
+          "id": "ma-followup",
+          "category": "follow-up",
+          "heading": "Follow-up plan",
+          "content": "Medicine clinic with Dr. Leila Haddad on August 20, 2026 at 2:00 p.m. A chest X-ray is scheduled for August 27, 2026 at 7:30 a.m. at Northridge Imaging to confirm clearing. Bring your remaining antibiotic bottles so the team can confirm you finished the course.",
+          "instructionId": "MA-FUP-001"
+        },
+        {
+          "id": "ma-recovery",
+          "category": "recovery",
+          "heading": "Recovery expectations",
+          "content": "Appetite and energy often lag behind the fever. Many people in this fictional pathway feel substantially better after finishing antibiotics but still tire easily for several weeks. Finish the medicine even if you feel well.",
+          "instructionId": "MA-REC-001"
+        }
+      ],
+      "documentName": "Approved discharge instructions – Marcus Chen",
+      "revision": "1.0"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "appt-el-1",
+      "patientId": "pt-elena",
+      "title": "Surgery clinic – incision check",
+      "provider": "Dr. Camila Ortiz",
+      "datetime": "2026-08-26T10:15:00",
+      "location": "Riverside Surgery Clinic, Suite 210",
+      "instructions": "Bring your medication list. You may eat breakfast. Plan 45 minutes.",
+      "status": "scheduled"
+    },
+    {
+      "id": "appt-ja-1",
+      "patientId": "pt-james",
+      "title": "Home health nursing visit",
+      "provider": "Harborview Home Health",
+      "datetime": "2026-08-15T13:00:00",
+      "location": "Home visit",
+      "instructions": "Have your medicine bottles and morning weight ready.",
+      "status": "scheduled"
+    },
+    {
+      "id": "appt-ja-2",
+      "patientId": "pt-james",
+      "title": "Heart-failure clinic",
+      "provider": "Dr. Naomi Brooks",
+      "datetime": "2026-08-18T09:00:00",
+      "location": "Harborview Cardiology, Floor 3",
+      "instructions": "Labs before the visit. Bring weight log.",
+      "status": "scheduled"
+    },
+    {
+      "id": "appt-pr-1",
+      "patientId": "pt-priya",
+      "title": "Outpatient physical therapy",
+      "provider": "Lakeside Rehab",
+      "datetime": "2026-08-14T11:00:00",
+      "location": "Lakeside Rehab Gym, Building B",
+      "instructions": "Wear loose shorts. Bring walker.",
+      "status": "scheduled"
+    },
+    {
+      "id": "appt-pr-2",
+      "patientId": "pt-priya",
+      "title": "Staple check",
+      "provider": "Orthopedic PA clinic",
+      "datetime": "2026-08-17T13:30:00",
+      "location": "Lakeside Orthopedic Institute, Clinic 4",
+      "instructions": "Do not remove the dressing at home unless instructed.",
+      "status": "scheduled"
+    },
+    {
+      "id": "appt-pr-3",
+      "patientId": "pt-priya",
+      "title": "Primary care – diabetes medicines",
+      "provider": "Dr. Anita Rao",
+      "datetime": "2026-08-24T08:45:00",
+      "location": "Westside Family Medicine",
+      "instructions": "Bring home glucose log if you keep one.",
+      "status": "scheduled"
+    },
+    {
+      "id": "appt-ma-1",
+      "patientId": "pt-marcus",
+      "title": "Medicine clinic follow-up",
+      "provider": "Dr. Leila Haddad",
+      "datetime": "2026-08-20T14:00:00",
+      "location": "Northridge General, Medicine Clinic",
+      "instructions": "Bring remaining antibiotic bottles.",
+      "status": "scheduled"
+    },
+    {
+      "id": "appt-ma-2",
+      "patientId": "pt-marcus",
+      "title": "Chest X-ray",
+      "provider": "Northridge Imaging",
+      "datetime": "2026-08-27T07:30:00",
+      "location": "Northridge Imaging, Ground Floor",
+      "instructions": "No special preparation. Arrive 15 minutes early.",
+      "status": "scheduled"
+    }
+  ],
+  "questions": [],
+  "feedback": []
+}

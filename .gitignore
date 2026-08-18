@@ -1,0 +1,15 @@
+node_modules/
+**/node_modules/
+dist/
+client/dist/
+.env
+**/.env
+.env.*
+!.env.example
+!**/.env.example
+*.log
+.DS_Store
+Thumbs.db
+server/src/data/runtime.json
+.vscode/
+*.local
